@@ -1,0 +1,15 @@
+{
+  "name": "muse-promo-motion-graphics",
+  "version": "3.1.0",
+  "description": "Unofficial Muse concept promo — 37.5s 60fps motion graphics built as HTML/CSS + GSAP and rendered with HyperFrames",
+  "scripts": {
+    "lint": "hyperframes lint app",
+    "snapshot": "hyperframes snapshot app -o qc --at 3,8,13.5,19,24,36.5 --no-end",
+    "render": "hyperframes render app -o render.mp4 -f 60 -q looks -w 3",
+    "music": "python3 music3.py"
+  },
+  "keywords": ["motion-graphics","hyperframes","gsap","video","ai-agents","portfolio"],
+  "author": "Arya Ardytia Putra",
+  "license": "MIT",
+  "dependencies": { "gsap": "^3.14.2", "hyperframes": "^0.10.75" }
+}
