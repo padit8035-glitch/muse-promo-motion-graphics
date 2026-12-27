@@ -1,0 +1,22 @@
+# dependencies
+node_modules/
+
+# renders (1080p master goes in a GitHub Release, not git)
+render*.mp4
+*.mp4
+!preview/muse-promo-preview-720p.mp4
+
+# QC snapshots & scratch
+qc/
+qc-*/
+probe/
+.tmp/
+.hf-cache/
+.hf-frames/
+
+# OS / editor
+.DS_Store
+*.log
+
+# hyperframes state
+app/.hyperframes/
